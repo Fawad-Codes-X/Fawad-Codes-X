@@ -1,7 +1,9 @@
-# 💫 Hi 👋, I'm Fawad Zaffar  
-**Full Stack Developer | MERN Stack | Java & Spring Boot | React Native**  
 
-📧 Email 👉 **fawad.bscs@gmail.com** | Open for collaborations, freelance, and tech discussions  
+<h1 align="center">
+  <b>Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="40px"> I'm Fawad Zafar</b>
+</h1>
+<h3 align="center">Full Stack Developer | MERN Stack | Java & Spring Boot | React Native</h3>
+<h4 align="center">📧 Email 👉 **fawad.bscs@gmail.com** | Open for collaborations, freelance, and tech discussions </h3>
 
 🔭 **Currently working on:** Backend systems with Spring Boot, REST APIs & full stack MERN apps  
 🌱 **Learning:** Microservices architecture, system design & scalable backend patterns  
@@ -12,6 +14,8 @@
 😄 **Pronouns:** He/Him  
 ⚡ **Fun fact:** Full stack by title, problem solver by mindset  
 💪 *"If it’s broken, I’ll fix it. If it doesn’t exist, I’ll build it."*
+
+<img src="https://i.pinimg.com/originals/06/60/ef/0660efe82fa3da42ed56eef013171835.gif" alt="Banner" width="100%" height="480px"/>
 
 
 ## 🌐 Socials:
@@ -27,6 +31,16 @@
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
+  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
+</picture>
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Fawad-Codes-X&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
